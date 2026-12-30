@@ -474,54 +474,47 @@ body {
 
 .ero-seal {
   position: absolute;
-  z-index: 3;
-  right: 8px;
-  bottom: 8px;
-  width: 62px !important;
-  max-width: 62px !important;
+  z-index: 8;
+  right: 0;
+  bottom: 0;
+  width: 24% !important;
+  max-width: 24% !important;
   min-width: 0;
-  aspect-ratio: 1;
+  height: 7.5%;
+  min-height: 28px;
+  max-height: 46px;
   box-sizing: border-box;
-  padding: 8px;
+  padding: 4px 7px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 1px;
-  border-radius: 50%;
-  color: #d6b36d;
+  gap: 5px;
+  border: 1px solid rgba(240, 215, 157, .9);
+  border-radius: 3px;
+  color: #f0d79d;
   text-align: center;
-  background: repeating-conic-gradient(from 4deg, #c5a059 0deg 2deg, #720e1e 2deg 7deg, #4a050f 7deg 10deg);
-  box-shadow: 0 3px 9px rgba(0, 0, 0, .32), inset 0 0 0 1px rgba(255, 225, 164, .55);
-  transform: rotate(-7deg);
+  background: linear-gradient(135deg, #4a050f 0%, #720e1e 58%, #4a050f 100%);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .42), inset 0 0 0 1px rgba(197, 160, 89, .3);
+  transform: none;
   pointer-events: none;
 }
 
 .ero-seal::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 7px;
-  border: 1px solid rgba(213, 178, 105, .95);
-  border-radius: 50%;
-  background: radial-gradient(circle at 32% 25%, #8c2330 0%, #720e1e 48%, #4a050f 100%);
-  box-shadow: inset 0 0 0 2px rgba(197, 160, 89, .34), inset 0 0 12px rgba(0, 0, 0, .34);
+  content: none;
 }
 
 .ero-seal::after {
-  content: "";
-  position: absolute;
-  inset: 11px;
-  border: 1px dashed rgba(213, 178, 105, .52);
-  border-radius: 50%;
+  content: none;
 }
 
 .ero-seal-lyre {
   position: relative;
   z-index: 1;
-  width: 12px;
-  height: 12px;
-  margin-bottom: 1px;
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  margin: 0;
   color: #e0c17e;
   filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .6));
 }
@@ -534,21 +527,38 @@ body {
   font-family: var(--font-classical);
   color: #f0d79d;
   text-shadow: 0 1px 2px rgba(0, 0, 0, .75);
-  line-height: 1.1;
+  line-height: 1.05;
 }
 
 .ero-seal-monogram {
-  font-size: .52rem;
+  font-size: clamp(.48rem, 1.05vw, .72rem);
   font-weight: 700;
-  letter-spacing: .09em;
+  letter-spacing: .06em;
 }
 
 .ero-seal-caption {
-  margin-top: 2px;
-  font-size: .22rem;
+  margin: 0;
+  font-size: clamp(.28rem, .58vw, .4rem);
   font-weight: 700;
-  letter-spacing: .055em;
+  letter-spacing: .04em;
   white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .ero-seal {
+    width: 27% !important;
+    max-width: 27% !important;
+    height: 8%;
+    min-height: 26px;
+    max-height: 38px;
+    padding: 3px 5px;
+    gap: 4px;
+  }
+
+  .ero-seal-lyre {
+    width: 12px;
+    height: 12px;
+  }
 }
 
 /* --------------------------------------------------------------------------
