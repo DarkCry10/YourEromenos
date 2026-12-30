@@ -477,10 +477,12 @@ body {
   z-index: 3;
   right: 8px;
   bottom: 8px;
-  width: 94px;
+  width: 62px !important;
+  max-width: 62px !important;
+  min-width: 0;
   aspect-ratio: 1;
   box-sizing: border-box;
-  padding: 13px;
+  padding: 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -517,8 +519,8 @@ body {
 .ero-seal-lyre {
   position: relative;
   z-index: 1;
-  width: 19px;
-  height: 19px;
+  width: 12px;
+  height: 12px;
   margin-bottom: 1px;
   color: #e0c17e;
   filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .6));
@@ -536,14 +538,14 @@ body {
 }
 
 .ero-seal-monogram {
-  font-size: .78rem;
+  font-size: .52rem;
   font-weight: 700;
   letter-spacing: .09em;
 }
 
 .ero-seal-caption {
   margin-top: 2px;
-  font-size: .31rem;
+  font-size: .22rem;
   font-weight: 700;
   letter-spacing: .055em;
   white-space: nowrap;
@@ -607,21 +609,22 @@ body {
   .ero-seal {
     right: 6px;
     bottom: 6px;
-    width: 78px;
-    padding: 11px;
+    width: 54px !important;
+    max-width: 54px !important;
+    padding: 7px;
   }
 
   .ero-seal-lyre {
-    width: 16px;
-    height: 16px;
+    width: 10px;
+    height: 10px;
   }
 
   .ero-seal-monogram {
-    font-size: .67rem;
+    font-size: .45rem;
   }
 
   .ero-seal-caption {
-    font-size: .27rem;
+    font-size: .19rem;
   }
 
   .archive-transition {
